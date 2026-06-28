@@ -1,0 +1,7 @@
+Dataset/
+__pycache__/
+array/images.p
+array/labels.p
+*.jpg
+*.jpeg
+*.png
